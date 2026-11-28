@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kampala Coffee House</title>
+
+<!-- THIS IS THE DESIGN PART - colours, boxes, buttons -->
+<style>
+/* Make everything fit well on phone */
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+body { background:#fdf6ee; color:#333; line-height:1.7; }
+
+/* TOP HEADER - brown bar with shop name */
+header { background:#3e1f04; color:white; padding:20px; text-align:center; }
+header p { color:#ffcc80; }
+
+/* MENU BAR - links to jump to parts of page */
+nav { background:#1a0e02; text-align:center; padding:10px; }
+nav a { color:white; text-decoration:none; padding:10px; font-weight:bold; }
+
+/* MAIN AREA - keeps everything in the middle */
+main { max-width:900px; margin:20px auto; padding:0 15px; }
+
+/* BIG PICTURE AT TOP */
+.hero { background:#6f4e37; color:white; text-align:center; padding:50px 20px; border-radius:12px; }
+.hero h2 { font-size:28px; }
+
+/* YELLOW BUTTON */
+.btn { background:#ffcc80; color:#3e1f04; padding:12px 25px; border-radius:25px; text-decoration:none; font-weight:bold; display:inline-block; margin-top:15px; }
+
+/* HEADINGS - brown colour */
+h2 { color:#6f4e37; margin:30px 0 10px; }
+
+/* WHITE BOXES - for menu, about, contact */
+.card { background:white; padding:20px; border-radius:12px; margin-bottom:15px; }
+
+/* PRICE - red colour, on right side */
+.price { color:red; font-weight:bold; float:right; }
+
+/* FORM - boxes where people type */
+input, select, textarea { width:100%; padding:12px; margin-top:5px; margin-bottom:10px; border:1px solid #ddd; border-radius:8px; }
+label { font-weight:bold; }
+
+/* SEND BUTTON - brown */
+.send { background:#6f4e37; color:white; padding:12px 20px; border:none; border-radius:8px; font-weight:bold; }
+/* CANCEL BUTTON - black */
+.cancel { background:black; color:white; padding:12px 20px; border:none; border-radius:8px; font-weight:bold; }
+
+/* BOTTOM FOOTER */
+footer { background:#1a0e02; color:white; text-align:center; padding:20px; margin-top:30px; }
+footer a { color:#ffcc80; text-decoration:none; }
+</style>
+</head>
+
+<body>
+
+<!-- ===== 1. TOP HEADER ===== -->
+<header>
+<h1>☕ KAMPALA COFFEE HOUSE</h1>
+<p>Freshly Brewed Happiness, From Uganda to Your Cup</p>
+</header>
+
+<!-- ===== 2. MENU LINKS - click to jump down ===== -->
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#order">Order</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<!-- ===== 3. HOME - Welcome ===== -->
+<div id="home" class="hero">
+<h2>Best Coffee in Kampala</h2>
+<p>100% Ugandan Coffee. Roasted fresh every morning.</p>
+<a href="#order" class="btn">Order Your Coffee Now</a>
+</div>
+
+<h2>Why Our Coffee?</h2>
+<div class="card">
+<p>✅ Grown in Mbale and Kasese<br>
+✅ Roasted fresh daily in Kampala<br>
+✅ Friendly staff<br>
+✅ Dine-in, Takeaway and Delivery</p>
+</div>
+
+<!-- ===== 4. MENU - What we sell ===== -->
+<h2 id="menu">Our Menu</h2>
+
+<div class="card">
+<h3>Espresso <span class="price">UGX 8,000</span></h3>
+<p>Strong, bold, small cup of pure coffee.</p>
+</div>
+
+<div class="card">
+<h3>Cappuccino <span class="price">UGX 12,000</span></h3>
+<p>Coffee + milk + foam. Our best seller.</p>
+</div>
+
+<div class="card">
+<h3>Cafe Latte <span class="price">UGX 12,000</span></h3>
+<p>Smooth, milky and creamy. Good for mornings.</p>
+</div>
+
+<div class="card">
+<h3>Mocha <span class="price">UGX 14,000</span></h3>
+<p>Coffee + chocolate + milk. Sweet and warm.</p>
+</div>
+
+<div class="card">
+<h3>Iced Coffee <span class="price">UGX 13,000</span></h3>
+<p>Cold coffee with ice. Best on a hot day.</p>
+</div>
+
+<div class="card">
+<h3>Tea + Samosa <span class="price">UGX 10,000</span></h3>
+<p>African tea with ginger + 2 hot samosas.</p>
+</div>
+
+<!-- ===== 5. ABOUT - Who we are ===== -->
+<h2 id="about">About Us</h2>
+<div class="card">
+<p>Kampala Coffee House started in 2020. We wanted Ugandans to enjoy their own coffee.</p><br>
+<p>We buy coffee directly from farmers in Mbale and Kasese. We pay them fairly. We roast it here in Kampala so you taste the real flavour of Uganda.</p><br>
+<p><b>Our Mission:</b> To serve fresh, affordable Ugandan coffee with love.</p>
+</div>
+
+<!-- ===== 6. ORDER FORM - People fill this ===== -->
+<h2 id="order">Order Form</h2>
+<div class="card">
+<form onsubmit="alert('Thank you! Your order has been received. We will call you.');return false;">
+
+<!-- Name box -->
+<label>Your Full Name</label>
+<input type="text" placeholder="e.g Nalwadda Caroline" required>
+
+<!-- Phone box -->
+<label>Phone / WhatsApp</label>
+<input type="tel" placeholder="e.g 0700 123456" required>
+
+<!-- Choose drink -->
+<label>Choose Your Drink</label>
+<select>
+<option>Cappuccino - UGX 12,000</option>
+<option>Cafe Latte - UGX 12,000</option>
+<option>Espresso - UGX 8,000</option>
+<option>Mocha - UGX 14,000</option>
+<option>Iced Coffee - UGX 13,000</option>
+<option>Tea + Samosa - UGX 10,000</option>
+</select>
+
+<!-- How many -->
+<label>How Many Cups?</label>
+<input type="number" value="1" min="1">
+
+<!-- Type of message -->
+<label>Type of Message</label>
+<select>
+<option>Order</option>
+<option>Appreciation</option>
+<option>Complaint</option>
+<option>Enquiry</option>
+</select>
+
+<!-- Message box -->
+<label>Your Message / Where to Deliver</label>
+<textarea rows="4" placeholder="e.g Deliver to Ntinda, Kampala..."></textarea>
+
+<!-- Buttons -->
+<button class="send" type="submit">Send Order</button>
+<button class="cancel" type="reset">Cancel / Clear</button>
+
+</form>
+</div>
+
+<!-- ===== 7. CONTACT - Where to find us ===== -->
+<h2 id="contact">Find Us</h2>
+<div class="card">
+<p><b>Location:</b> Plot 12, Kampala Road, Kampala<br>
+<b>Phone:</b> +256 700 123456<br>
+<b>Email:</b> hello@kampalacoffee.com<br>
+<b>Hours:</b> Monday - Sunday: 7:00am - 9:00pm<br>
+<b>Delivery:</b> Kampala, Ntinda, Kira, Naalya</p>
+</div>
+
+</main>
+
+<!-- ===== 8. FOOTER - Bottom of page ===== -->
+<footer>
+<p><b>Kampala Coffee House</b> | Freshly Brewed Happiness<br>
+<a href="#home">Home</a> | <a href="#menu">Menu</a> | <a href="#about">About</a> | <a href="#order">Order</a> | <a href="#contact">Contact</a><br>
+© 2026 Kampala Coffee House</p>
+</footer>
+
+</body>
+</html>
